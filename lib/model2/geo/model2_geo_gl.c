@@ -12,7 +12,7 @@
 #include "model2_geo_gl.h"
 #include "lift_log.h"
 
-#ifdef I960_HOST_HAVE_GL
+#if defined(I960_HOST_HAVE_GL) && !defined(SEGAMOD2_GLES) && !defined(__aarch64__)
 
 #include "model2_geo_tex.h"
 

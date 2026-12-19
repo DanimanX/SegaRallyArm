@@ -5,7 +5,7 @@
 
 #include "model2_geo.h"
 
-#ifdef I960_HOST_HAVE_GL
+#if defined(I960_HOST_HAVE_GL) && !defined(SEGAMOD2_GLES) && !defined(__aarch64__)
 void model2_geo_gl_tex_init(void);
 void model2_geo_gl_tex_shutdown(void);
 /* Attract + race publish into the same latch; this draws it. */
